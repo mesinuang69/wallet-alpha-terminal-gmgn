@@ -1,0 +1,36 @@
+{
+  "name": "wallet-alpha-terminal",
+  "version": "0.2.0",
+  "description": "Terminal bot untuk scoring profitabilitas wallet Solana/EVM: GMGN CLI integration, first-buy quality, DCA/swing/scalp PnL, EV, profit factor, ROI, winrate, leaderboard.",
+  "type": "module",
+  "bin": {
+    "wallet-alpha": "dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "sample": "tsx src/index.ts csv --file sample/trades.sample.csv --wallet WALLET_A --mode both --export-json out/sample-report.json",
+    "leaderboard:sample": "tsx src/index.ts leaderboard-csv --file sample/trades.sample.csv --wallets WALLET_A,WALLET_B --mode both",
+    "gmgn:doctor": "tsx src/index.ts gmgn-doctor",
+    "gmgn:sample": "tsx src/index.ts csv --file sample/trades.sample.csv --wallet WALLET_A --mode both --export-json out/sample-report.json",
+    "gmgn:wallet": "tsx src/index.ts gmgn --wallet <WALLET_ADDRESS> --chain sol --period 30d --pages 5 --mode both",
+    "gmgn:leaderboard": "tsx src/index.ts gmgn-leaderboard --wallets <WALLET_A>,<WALLET_B> --chain sol --period 30d --pages 3 --mode both"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.7",
+    "ora": "^8.2.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "data": {
+    "list": [
+      {
+        "tx_hash": "gmgn-a-1",
+        "timestamp": 1781974800,
+        "side": "buy",
+        "token_address": "TOKEN_X",
+        "token_symbol": "AAA",
+        "token_amount": "1000000",
+        "price_usd": "0.0001",
+        "amount_usd": "100",
+        "dex": "jupiter"
+      },
+      {
+        "tx_hash": "gmgn-a-2",
+        "timestamp": 1781985600,
+        "side": "buy",
+        "token_address": "TOKEN_X",
+        "token_symbol": "AAA",
+        "token_amount": "500000",
+        "price_usd": "0.00015",
+        "amount_usd": "75",
+        "dex": "jupiter"
+      },
+      {
+        "tx_hash": "gmgn-a-3",
+        "timestamp": 1782003600,
+        "side": "sell",
+        "token_address": "TOKEN_X",
+        "token_symbol": "AAA",
+        "token_amount": "800000",
+        "price_usd": "0.0003",
+        "amount_usd": "240",
+        "dex": "jupiter"
+      }
+    ]
+  }
+}
